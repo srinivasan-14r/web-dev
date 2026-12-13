@@ -1,4 +1,13 @@
-This repository is about  the three things I've learned. 1. git add, 2. git commit and git log --oneline
-git add is used to move changes from the working directory to the staging area.
-git commit saves the staged changes as a snapshot and adds them to the project history.
-git log --oneline displays your repository's commit history in a compact, single line per commit format.
+# Web Dev Journey
+
+My practice repo while learning full-stack development.
+
+## What's inside
+
+- `week1/` – my first HTML pages: headings, links, lists, tables and forms
+
+## What I learned
+
+- How to structure a page with `html`, `head` and `body`
+- `git add` moves changes to the staging area
+- `git commit` saves a snapshot to the history
