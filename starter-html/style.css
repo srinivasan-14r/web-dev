@@ -7,6 +7,10 @@ body{
     padding: 0 16px;
 }
 
+header{
+    margin-bottom: 0.5rem;
+}
+
 h1{
     color: navy;
     font-size: 2.5rem;
@@ -19,7 +23,7 @@ h2{
 footer{
     color: grey;
     font-size: 14px;
-    border-top: 8px solid #ccc;
+    border-top: 1px solid #ccc;
     padding-top: 16px;
 }
 
@@ -29,12 +33,12 @@ footer{
     padding: 20px;
     margin-bottom: 16px;
     border-radius: 8px;
-
 }
 
 #most-read{
     background-color: #fde06c;
     padding: 20px;
+    border-radius: 8px;
 }
 
 nav a{
